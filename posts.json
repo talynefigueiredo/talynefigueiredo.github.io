@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-07T17:30:50-03:00",
+ "atualizadoEm": "2026-12-07T17:36:10-03:00",
  "posts": [
   {
    "id": "stj-qualificadora-surpresa-incompativel-homicidio-transito-dolo-eventual",
@@ -46,6 +46,30 @@
     "processo penal"
    ],
    "ementaPendente": false
+  },
+  {
+   "id": "stj-inf911-lesao-violencia-domestica-prova-sem-pericia",
+   "data": "2026-11-17",
+   "tribunal": "STJ",
+   "orgao": "Quinta Turma",
+   "area": "Processo Penal",
+   "impacto": "desfavoravel",
+   "temas": [
+    "Provas e buscas",
+    "Crimes em espécie"
+   ],
+   "titulo": "STJ: em lesão corporal por violência doméstica, a palavra da vítima pode provar a materialidade sem exame pericial",
+   "assunto": "Lesão corporal contra a mulher por razões da condição do sexo feminino. Desclassificação para vias de fato. Exame de corpo de delito.",
+   "processo": "Processo em segredo de justiça, Rel. Ministro Reynaldo Soares da Fonseca, Quinta Turma, por unanimidade, julgado em 17/11/2026.",
+   "fonteNome": "Informativo de Jurisprudência do STJ n. 911",
+   "fonteUrl": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D023126",
+   "rotuloTexto": "Destaque oficial",
+   "texto": "Nos crimes de lesão corporal praticados em contexto de violência doméstica e familiar contra a mulher, a materialidade delitiva pode ser comprovada pela palavra da vítima corroborada por outros elementos de prova, não estando a prova indireta condicionada ao comparecimento da vítima ao exame pericial.",
+   "tags": [
+    "lesão corporal",
+    "violência doméstica",
+    "exame de corpo de delito"
+   ]
   },
   {
    "id": "stj-inf909-juri-prazo-mp-defensoria-entrega-autos",
@@ -496,6 +520,30 @@
    "imagemAlt": "Bancada de marcenaria com ferramentas, sem pessoas"
   },
   {
+   "id": "stj-inf911-prisao-domiciliar-quatro-especies",
+   "data": "2026-10-28",
+   "tribunal": "STJ",
+   "orgao": "Quinta Turma",
+   "area": "Execução Penal",
+   "impacto": "neutro",
+   "temas": [
+    "Execução penal",
+    "Prisões e cautelares"
+   ],
+   "titulo": "STJ classifica a prisão domiciliar em quatro espécies",
+   "assunto": "Prisão domiciliar. Espécies. Classificação quadripartite. Norma efetivamente aplicada. Segurança jurídica e controle racional da decisão.",
+   "processo": "AgRg no HC 1.118.211-RS, Rel. Ministro Ribeiro Dantas, Quinta Turma, por unanimidade, julgado em 20/10/2026, DJEN de 28/10/2026.",
+   "fonteNome": "Informativo de Jurisprudência do STJ n. 911",
+   "fonteUrl": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022688",
+   "rotuloTexto": "Destaque oficial",
+   "texto": "Diante da necessidade de explicitar a norma efetivamente aplicada, pressuposto da segurança jurídica e do controle racional da decisão, a prisão domiciliar deve ser classificada em quatro espécies: (i) prisão domiciliar cautelar, que substitui a prisão preventiva; (ii) prisão albergue domiciliar, em regime aberto; (iii) prisão domiciliar substitutiva do cárcere, em regime semiaberto ou fechado; e (iv) prisão domiciliar por inexistência de estabelecimento adequado.",
+   "tags": [
+    "prisão domiciliar",
+    "execução penal",
+    "regime de pena"
+   ]
+  },
+  {
    "id": "stj-inf907-ingresso-domiciliar-sem-urgencia",
    "data": "2026-10-27",
    "tribunal": "STJ",
@@ -703,6 +751,30 @@
    ],
    "imagemAlt": "Sala de depoimento vazia com cadeira e mesa",
    "imagem": "img/stj-interrogatorio-policial-sem-advogado-prejuizo.jpg"
+  },
+  {
+   "id": "stj-inf911-furto-pequeno-valor-sem-danos",
+   "data": "2026-10-27",
+   "tribunal": "STJ",
+   "orgao": "Sexta Turma",
+   "area": "Direito Penal",
+   "impacto": "favoravel",
+   "temas": [
+    "Crimes em espécie",
+    "Dosimetria e pena"
+   ],
+   "titulo": "STJ: no furto, o pequeno valor considera apenas a coisa furtada, sem somar os danos causados na execução",
+   "assunto": "Furto qualificado pelo rompimento de obstáculo e escalada. Pequeno valor da coisa furtada. Art. 155, § 2º, do CP.",
+   "processo": "REsp 2.294.353-PR, Rel. Ministro Sebastião Reis Júnior, Sexta Turma, por unanimidade, julgado em 22/10/2026, DJEN 27/10/2026.",
+   "fonteNome": "Informativo de Jurisprudência do STJ n. 911",
+   "fonteUrl": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D023129",
+   "rotuloTexto": "Destaque oficial",
+   "texto": "A expressão legal \"pequeno valor da coisa furtada\", contida no art. 155, § 2º, do Código Penal, refere-se ao valor da res furtiva, inexistindo autorização normativa para a inclusão de danos produzidos durante a prática delitiva, ainda que relacionados ao rompimento de obstáculo ou a outros meios de execução do crime.",
+   "tags": [
+    "furto",
+    "pequeno valor",
+    "art. 155 CP"
+   ]
   },
   {
    "id": "stj-consequencias-crime-abalo-generico-pena-base",
