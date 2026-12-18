@@ -1,6 +1,141 @@
 {
- "atualizadoEm": "2026-12-07T17:36:10-03:00",
+ "atualizadoEm": "2026-12-18T11:25:36-03:00",
  "posts": [
+  {
+   "id": "stj-aresp-3361521-sequestro-crime-tributario-periculum-in-mora",
+   "data": "2026-12-18",
+   "tribunal": "STJ",
+   "orgao": "Quinta Turma",
+   "area": "Processo Penal",
+   "impacto": "desfavoravel",
+   "temas": [
+    "Prisões e cautelares"
+   ],
+   "titulo": "STJ: sequestro de bens do Decreto-Lei 3.240/1941 em crime tributário dispensa prova de periculum in mora",
+   "assunto": "DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CRIME CONTRA A ORDEM TRIBUTÁRIA. SUPOSTA OMISSÃO DE OPERAÇÕES DE SAÍDA NOS LIVROS FISCAIS. PREJUÍZO ESTIMADO EM R$ 1,3 MILHÃO AO FISCO ESTADUAL. PEDIDO DE SEQUESTRO DE BENS NEGADO PELO TRIBUNAL LOCAL. CONTROVÉRSIA EXCLUSIVAMENTE JURÍDICA. SÚMULA N. 7/STJ AFASTADA. EXIGÊNCIA DE PERICULUM IN MORA CONCRETO. CONDIÇÃO NÃO PREVISTA NO ART. 3º DO DECRETO-LEI N. 3.240/1941. PRETENSA SUFICIÊNCIA DA EXECUÇÃO FISCAL. IRRELEVÂNCIA ANTE A INDEPENDÊNCIA DAS INSTÂNCIAS. INDÍCIOS VEEMENTES E PARCELAMENTO SUPERVENIENTE A SEREM EXAMINADOS PELO JUÍZO DE PRIMEIRO GRAU. PARCIAL PROVIMENTO.",
+   "processo": "AREsp n. 3.361.521/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.",
+   "fonteNome": "Consulta processual do STJ – pesquise pelo número do processo",
+   "fonteUrl": "https://consulta-processo.web.stj.jus.br/",
+   "rotuloTexto": "Ementa",
+   "texto": "I. Caso em exame\n1. Agravo em recurso especial interposto pelo Ministério Público contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que manteve o indeferimento do pedido de sequestro de bens, fundado no Decreto-Lei n. 3.240/1941, formulado contra réu acusado de supostamente omitir operações de saída de mercadorias nos livros fiscais, com prejuízo estimado em R$ 1.306.823,64 ao fisco estadual, e contra a sociedade empresária que administrava. O Tribunal de origem exigiu a demonstração concreta do periculum in mora e invocou a suficiência dos meios fiscais de cobrança do crédito tributário.\nII. Questão em discussão\n2. A questão em discussão consiste em saber se o sequestro de bens previsto no Decreto-Lei n. 3.240/1941 depende da demonstração concreta do periculum in mora e da insuficiência dos meios fiscais de cobrança do crédito tributário.\nIII. Razões de decidir\n3. A Súmula n. 7/STJ não incide, porque a controvérsia diz respeito aos requisitos legais da medida e se resolve sobre a moldura fática fixada no acórdão recorrido. A preliminar de ausência de impugnação específica suscitada na contraminuta não procede, pois os óbices nela apontados não integraram a decisão de inadmissão, apoiada unicamente naquele enunciado.\n4. A tese foi prequestionada, e os princípios constitucionais mencionados no acórdão recorrido serviram à interpretação da lei especial, sem constituir fundamento constitucional autônomo apto a atrair a Súmula n. 126/STJ.\n5. O art. 3º do Decreto-Lei n. 3.240/1941 exige apenas indícios veementes da responsabilidade e a indicação dos bens, e a jurisprudência do Superior Tribunal de Justiça dispensa a prévia comprovação do periculum in mora. A contemporaneidade dos arts. 312, § 2º, e 315, § 1º, do CPP é própria da prisão preventiva e não se estende às medidas assecuratórias patrimoniais.\n6. A existência de execução fiscal não exclui o sequestro penal, que resguarda os efeitos patrimoniais da condenação previstos nos arts. 8º e 9º do Decreto-Lei n. 3.240/1941, dada a independência entre as esferas penal e tributária. O precedente sobre o valor mínimo de reparação do art. 387, IV, do CPP trata de instituto diverso.\n7. O exame dos indícios veementes, dos bens indicados, do parcelamento superveniente do débito e da proporcionalidade da medida exige a valoração dos elementos dos autos e cabe ao juízo de primeiro grau, razão pela qual não se decreta desde logo o sequestro.\nIV. Dispositivo\n8. Agravo conhecido para dar parcial provimento ao recurso especial.",
+   "tags": [
+    "STJ",
+    "sequestro de bens",
+    "crime tributário",
+    "medidas assecuratórias"
+   ],
+   "ementaPendente": false,
+   "imagem": "img/stj-aresp-3361521-sequestro-crime-tributario-periculum-in-mora.jpg",
+   "imagemAlt": "Balança de latão antiga sobre mesa de madeira em tons de creme e vinho"
+  },
+  {
+   "id": "stj-agrg-aresp-3352058-periodo-depurador-reincidencia",
+   "data": "2026-12-18",
+   "tribunal": "STJ",
+   "orgao": "Sexta Turma",
+   "area": "Direito Penal",
+   "impacto": "favoravel",
+   "temas": [
+    "Dosimetria e pena"
+   ],
+   "titulo": "STJ: condenação extinta há mais de cinco anos não gera reincidência",
+   "assunto": "DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. FALTA DE IMPUGNAÇÃO ESPECÍFICA DA DECISÃO DE INADMISSÃO. REINCIDÊNCIA. PERÍODO DEPURADOR. AGRAVO REGIMENTAL DESPROVIDO. HABEAS CORPUS CONCEDIDO DE OFÍCIO.",
+   "processo": "AgRg no AREsp n. 3.352.058/SP, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 20/10/2026, DJEN de 23/10/2026.",
+   "fonteNome": "Consulta processual do STJ – pesquise pelo número do processo",
+   "fonteUrl": "https://consulta-processo.web.stj.jus.br/",
+   "rotuloTexto": "Ementa",
+   "texto": "I. Caso em exame\n1. Agravo regimental contra decisão da Presidência do STJ que não conheceu do agravo em recurso especial por falta de impugnação específica de dois dos três fundamentos da decisão de inadmissão, a Súmula n. 284/STF e a ausência de comprovação do dissídio. O agravante foi condenado à pena de 5 (cinco) anos e 4 (quatro) meses de reclusão, em regime inicial fechado, por ter aposto fita isolante no último algarismo da placa do veículo que conduzia, transformando o número 5 em 8, para escapar do rodízio municipal.\n2. O agravante sustenta que o agravo em recurso especial combateu em substância o óbice da Súmula n. 284/STF e que a insurgência sempre se limitou à alínea a. Subsidiariamente, pede a concessão de habeas corpus de ofício para afastar da reincidência condenação cuja punibilidade foi extinta em 2017, para afastar a valoração negativa da culpabilidade, por suposto bis in idem com a reincidência, e para fixar o regime semiaberto.\nII. Questão em discussão\n3. Há duas questões em discussão: (i) saber se o agravo em recurso especial impugnou especificamente todos os fundamentos da decisão de inadmissão; e (ii) saber se há ilegalidade flagrante na dosimetria que autorize a concessão de habeas corpus de ofício.\nIII. Razões de decidir\n4. A decisão de inadmissão do recurso especial é incindível e deve ser impugnada em sua integralidade. O agravo em recurso especial enfrentou apenas a Súmula n. 7/STJ e reiterou a tese de atipicidade, sem rebater a deficiência de fundamentação nem a falta de comprovação do dissídio, embora o recurso especial tivesse sido interposto pelas alíneas a e c.\n5. A renúncia à alínea c e a complementação da impugnação apenas no agravo regimental não suprem a deficiência, alcançada pela preclusão consumativa.\n6. A condenação por furto qualificado tentado, cuja punibilidade foi extinta por indulto em 8/8/2017, não gera reincidência quanto ao crime praticado em 9/4/2025, porque decorrido o prazo de 5 (cinco) anos do art. 64, I, do CP.\n7. Remanescem duas condenações aptas a gerar a reincidência, uma delas compensada com a confissão espontânea. A agravante incide, assim, na fração de 1/6, e não de 1/3, o que reduz a pena a 4 (quatro) anos e 8 (oito) meses de reclusão e 15 (quinze) dias-multa.\n8. O cometimento do crime em gozo de livramento condicional justifica a valoração negativa da culpabilidade e não se confunde com a condenação anterior que fundamenta a reincidência, de modo que não há bis in idem.\n9. O regime inicial fechado subsiste, porque a pena supera 4 (quatro) anos, o agravante é reincidente e há circunstâncias judiciais desfavoráveis.\nIV. Dispositivo\n10. Agravo regimental desprovido. Habeas corpus concedido de ofício.",
+   "tags": [
+    "STJ",
+    "reincidência",
+    "período depurador",
+    "dosimetria"
+   ],
+   "ementaPendente": false,
+   "imagem": "img/stj-agrg-aresp-3352058-periodo-depurador-reincidencia.jpg",
+   "imagemAlt": "Ampulheta antiga sobre livros jurídicos em tons de bege e vinho"
+  },
+  {
+   "id": "stj-resp-2269318-foto-rede-social-reconhecimento-pessoal",
+   "data": "2026-12-18",
+   "tribunal": "STJ",
+   "orgao": "Sexta Turma",
+   "area": "Processo Penal",
+   "impacto": "favoravel",
+   "temas": [
+    "Provas e buscas"
+   ],
+   "titulo": "STJ: foto vista em rede social antes do reconhecimento não é prova autônoma da autoria",
+   "assunto": "DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO PELO EMPREGO DE ARMA DE FOGO. RECONHECIMENTO PESSOAL. ART. 226 DO CPP. TEMA REPETITIVO N. 1.258/STJ. PRÉVIA VISUALIZAÇÃO DE FOTOGRAFIA DO SUSPEITO EM REDE SOCIAL. ELEMENTO INTEGRANTE DA MESMA CADEIA IDENTIFICATÓRIA. AUSÊNCIA DE PROVA AUTÔNOMA E INDEPENDENTE DA AUTORIA. CONDENAÇÃO LASTREADA EM RECONHECIMENTO INVÁLIDO. ABSOLVIÇÃO. ART. 386, VII, DO CPP.",
+   "processo": "REsp n. 2.269.318/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.",
+   "fonteNome": "Consulta processual do STJ – pesquise pelo número do processo",
+   "fonteUrl": "https://consulta-processo.web.stj.jus.br/",
+   "rotuloTexto": "Ementa",
+   "texto": "1. A controvérsia consiste em definir se a prévia visualização, pela vítima, de fotografia do acusado em rede social configura prova autônoma apta a sustentar a condenação, apesar da invalidade do reconhecimento pessoal realizado em desacordo com o art. 226 do Código de Processo Penal, à luz das teses firmadas no Tema Repetitivo n. 1.258/STJ.\n2. A discussão não demanda revolvimento do conjunto fático-probatório, mas apenas a qualificação jurídica de fatos expressamente reconhecidos pelas instâncias ordinárias, circunstância que afasta a incidência da Súmula 7/STJ.\n3. Nos termos do Tema Repetitivo n. 1.258/STJ, as formalidades previstas no art. 226 do Código de Processo Penal possuem caráter cogente, e a condenação não pode subsistir quando fundada em reconhecimento inválido desacompanhado de provas autônomas e independentes de autoria.\n4. A identificação do suspeito pela vítima em fotografia visualizada em rede social anteriormente ao reconhecimento formal não constitui elemento probatório autônomo, por integrar a mesma cadeia cognitiva e identificatória que culminou no ato posteriormente realizado em desconformidade com as exigências legais.\n5. A prévia exposição da vítima à imagem do investigado, especialmente por meio de fotografias visualizadas informalmente em ambientes digitais, representa fator apto a comprometer a confiabilidade do reconhecimento subsequente, não podendo ser tratada como fonte independente de convencimento.\n6. Hipótese em que as instâncias ordinárias consignaram inexistirem prisão em flagrante, apreensão da res furtiva, localização da arma supostamente empregada ou quaisquer outros elementos probatórios desvinculados da cadeia identificatória formada pela visualização da fotografia e pelo posterior reconhecimento policial irregular.\n7. Ausentes provas independentes aptas a corroborar a autoria delitiva após a desconsideração do reconhecimento inválido, impõe-se a aplicação da orientação firmada no Tema Repetitivo n. 1.258/STJ, com a absolvição do recorrente, nos termos do art. 386, VII, do Código de Processo Penal. Prejudicado o exame das demais teses recursais.\n8. Recurso especial provido para absolver o recorrente, nos termos da fundamentação.",
+   "tags": [
+    "STJ",
+    "reconhecimento pessoal",
+    "art. 226 do CPP",
+    "Tema 1.258"
+   ],
+   "ementaPendente": false,
+   "imagem": "img/stj-resp-2269318-foto-rede-social-reconhecimento-pessoal.jpg",
+   "imagemAlt": "Porta-retratos vazio sobre mesa em tons de creme e vinho"
+  },
+  {
+   "id": "stj-agrg-hc-1004256-lideranca-faccao-pronuncia",
+   "data": "2026-12-18",
+   "tribunal": "STJ",
+   "orgao": "Sexta Turma",
+   "area": "Processo Penal",
+   "impacto": "favoravel",
+   "temas": [
+    "Júri"
+   ],
+   "titulo": "STJ: posição de liderança em facção, por si só, não basta para a pronúncia",
+   "assunto": "AGRAVO REGIMENTAL NO HABEAS CORPUS. HOMICÍDIOS QUALIFICADOS TENTADOS. PRONÚNCIA. INDÍCIOS SUFICIENTES DE AUTORIA. STANDARD PROBATÓRIO. CONTROLE JURÍDICO COMPATÍVEL COM OS LIMITES DO HABEAS CORPUS. AUTORIA INTELECTUAL. POSIÇÃO HIERÁRQUICA EM FACÇÃO CRIMINOSA. INSUFICIÊNCIA PARA A PRONÚNCIA. DESPRONÚNCIA MANTIDA. AGRAVO REGIMENTAL NÃO PROVIDO.",
+   "processo": "AgRg no HC n. 1.004.256/RS, relator Ministro Rogerio Schietti, Sexta Turma, julgado em 3/12/2026, DJEN de 10/12/2026.",
+   "fonteNome": "Consulta processual do STJ – pesquise pelo número do processo",
+   "fonteUrl": "https://consulta-processo.web.stj.jus.br/",
+   "rotuloTexto": "Ementa",
+   "texto": "1. O habeas corpus não constitui sucedâneo de recurso especial ou de revisão criminal, e é vedada a sua utilização para o reexame de fatos e provas já apreciados pelas instâncias ordinárias. Esse entendimento, todavia, comporta temperamento quando a ilegalidade flagrante se evidencia a partir dos próprios elementos constantes do acórdão impugnado, sem necessidade de incursão probatória autônoma.\n2. Distinguem-se o reexame de provas, que consiste na atribuição de novo valor de convicção a elementos fáticos já analisados, providência inadmissível em habeas corpus, e o controle jurídico-constitucional do standard probatório, que diz respeito à verificação, a partir dos próprios elementos narrados na decisão impugnada, de se o conjunto de indícios colhidos atinge o patamar mínimo exigido para a pronúncia. Verificar se os indícios existentes satisfazem ou não o standard probatório da pronúncia é tarefa jurídica, e não fática, compatível com os limites do habeas corpus.\n3. A pronúncia tem a função institucional de servir como filtro da acusação, ao permitir que apenas imputações fundadas em materialidade comprovada e em indícios suficientes de autoria alcancem o Conselho de Sentença. Este Tribunal, especialmente a partir do julgamento do REsp n. 2.091.647/DF, passou a exigir, para a pronúncia, um rol probatório qualificado: não basta a mera preponderância das provas incriminatórias, tampouco se exige a certeza além de qualquer dúvida razoável, reservada para a condenação. Exige-se elevada probabilidade de que o réu seja autor ou partícipe do delito imputado.\n4. A autoria intelectual, embora admita ser demonstrada por indícios, exige que esses indícios sejam concretos, específicos e relacionados ao fato objeto da imputação. A posição hierárquica do acusado na organização criminosa pode figurar como elemento de contexto relevante, mas não pode constituir, por si só, o único dado a sustentar a pronúncia, sob pena de se instituir uma espécie de responsabilidade objetiva incompatível com os fundamentos do direito penal do fato.\n5. No caso concreto, os elementos produzidos em juízo para sustentar a pronúncia do paciente se referem à sua posição no interior da facção, e não ao fato específico objeto da ação penal. O Delegado de Polícia afirmou que o nome do paciente surgiu porque o corréu seria o segundo na escala hierárquica da facção, abaixo dele, e, questionado se havia algum outro elemento a indicá-lo, respondeu que, coletado naquele inquérito, não, mas que, por praxe, já se havia identificado em outras investigações que os homicídios naquela região não aconteciam sem o aval da liderança. O policial civil ouvido limitou-se a referir que o paciente e o corréu eram “os donos” do local e “da alta patente” da organização.\n6. A testemunha apontada como o alvo dos disparos respondeu afirmativamente à pergunta do Ministério Público sobre se o corréu e o paciente queriam matá-la, mas, no mesmo depoimento, declarou que nunca viu o paciente, que não sabia quem comandava a facção, que não sabia ser o visado no restaurante e que não tinha “nem ideia” de quem teria mandado praticar o ataque. A resposta foi dada a pergunta que já continha a resposta e não veio acompanhada de nenhuma razão de ciência; o próprio Tribunal de origem registrou que a testemunha prestou em juízo relato relativamente divergente do apresentado na fase policial. Uma afirmação genérica, sem base em conhecimento próprio e contrariada pelo restante do depoimento, não constitui indício concreto de que o paciente tenha ordenado ou anuído com o ataque.\n7. Não há nenhum elemento que indique, ainda que de forma indireta, que o paciente ordenou o ataque ao restaurante, foi comunicado da intenção de praticá-lo, aprovou a conduta do corréu antes, durante ou depois de sua execução ou que havia, naquele episódio específico, razão para que a cadeia hierárquica da facção fosse acionada. O nome do paciente surgiu por praxe investigativa, por presunção operacional de que nenhum crime praticado pela facção ocorreria sem a anuência do líder, e não por elementos de prova específicos do fato em apuração.\n8. A ausência de prova direta, comum na criminalidade organizada, não autoriza a inversão do ônus probatório nem a substituição da prova por raciocínios de natureza presuntiva que traduzem a lógica da responsabilidade objetiva: “é líder, logo mandou”. A premissa de que crimes dessa natureza somente são praticados com a determinação e a anuência dos membros do topo da cadeia hierárquica é sociologicamente plausível como generalização abstrata, mas não constitui prova nem indício suficiente de que, no fato concreto, o paciente deu sua anuência. Admiti-la como suficiente para a pronúncia faria qualquer líder de organização criminosa responder, automaticamente, por todos os crimes cometidos por seus integrantes em seu território, o que, além de constituir responsabilidade penal objetiva, implicaria a irrelevância da fase de instrução do procedimento do júri.\n9. Agravo regimental não provido.",
+   "tags": [
+    "STJ",
+    "pronúncia",
+    "júri",
+    "autoria intelectual"
+   ],
+   "ementaPendente": false,
+   "imagem": "img/stj-agrg-hc-1004256-lideranca-faccao-pronuncia.jpg",
+   "imagemAlt": "Plenário de júri vazio com cadeiras de madeira em tons de bege e vinho"
+  },
+  {
+   "id": "lei-15587-2026-trafico-animais-silvestres",
+   "data": "2026-12-18",
+   "tribunal": "Legislação",
+   "orgao": "Presidência da República",
+   "area": "Direito Penal",
+   "impacto": "neutro",
+   "temas": [
+    "Alterações legislativas",
+    "Crimes em espécie"
+   ],
+   "titulo": "Lei 15.587/2026 tipifica o tráfico de animais silvestres e aumenta penas da Lei dos Crimes Ambientais",
+   "assunto": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), para tipificar o crime de tráfico de animais silvestres e aumentar penas de crimes nela previstos.",
+   "processo": "Lei nº 15.587, de 15 de dezembro de 2026. Vigência na data da publicação (art. 3º).",
+   "fonteNome": "Lei nº 15.587/2026 – Planalto",
+   "fonteUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15587.htm",
+   "rotuloTexto": "Texto da lei",
+   "texto": "Art. 1º A Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), passa a vigorar com as seguintes alterações:\n“Art. 29. (...)\nPena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1º (...)\n(...)\nIII – (revogado).\n§ 2º (Revogado).\n(...)\n§ 7º As disposições deste artigo não se aplicam ao manejo e ao controle da fauna exótica invasora nociva realizados conforme legislação vigente.” (NR)\n“Art. 29-A. Vender, expor ou anunciar à venda, oferecer, permutar, exportar, importar ou introduzir no País, adquirir, receber, trazer consigo, guardar, ter em cativeiro ou em depósito, utilizar, fornecer, remeter ou transportar, ainda que gratuitamente, ovos, larvas ou espécimes da fauna exótica ou silvestre, inclusive aquática, nativa ou em rota migratória, bem como produtos e objetos dela oriundos, sem a devida permissão, licença ou autorização da autoridade competente ou em desacordo com aquela obtida:\nPena – reclusão de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1º Incorre nas mesmas penas quem vender, expor ou anunciar à venda, oferecer, permutar, exportar, importar ou introduzir no País, adquirir, receber, trazer consigo, guardar, ter em depósito, utilizar, fornecer, remeter ou transportar, ainda que gratuitamente, substância, princípio ativo ou patrimônio genético derivados da fauna silvestre, inclusive aquática, nativa, exótica ou em rota migratória, em desacordo com as normas vigentes.\n§ 2º Se o crime previsto no caput ou no § 1º deste artigo é praticado:\nI – contra espécie rara, endêmica de bioma brasileiro ou considerada ameaçada de extinção, ainda que somente no local da infração, ou contra animais oriundos de unidades de conservação;\nII – com o agente prevalecendo-se de função pública ou no desempenho de atividade de guarda, vigilância, proteção ou criação de animais;\nIII – com violência ou grave ameaça à pessoa ou com emprego de arma de fogo;\nIV – com o uso de gaiola, mala, caixa, saco ou recipiente similar que submeta o animal a maus-tratos, bem como com armazenamento ou transporte do animal em condição que o submeta a essa mesma situação;\nV – com a modificação física do animal por meio de processos como depenagem, pintura, tatuagem, mutilação ou qualquer outro que implique alteração das características originais ou típicas do animal;\nVI – com o fim de extrair pele, penas, dentes, patas ou outras partes do animal para a confecção de produtos de vestuário ou de decoração, remédios populares, artefatos artísticos ou similares, ressalvado o disposto no § 1º do art. 215 da Constituição Federal;\nVII – entre Estados da Federação ou entre estes e o Distrito Federal;\nVIII – para obtenção de lucro ou de vantagem pecuniária;\nIX – com o resultado morte do animal;\nX – com evidências de transnacionalidade do delito, em razão de sua natureza, da procedência do animal apreendido e das circunstâncias do fato.\nPena – reclusão de 3 (três) a 8 (oito) anos, e multa.\n§ 3º As disposições deste artigo não se aplicam ao manejo e ao controle da fauna exótica invasora nociva realizados conforme legislação vigente.\n§ 4º (VETADO).”\n“Art. 30. (...)\nPena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.” (NR)\n“Art. 32. (...)\n(...)\n§ 1º-D. Quando se tratar de animais silvestres nativos ou em rota migratória, a pena para as condutas descritas no caput deste artigo será de reclusão, de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1º-E. Quando se tratar de equídeos, a pena para as condutas descritas no caput deste artigo será de reclusão, de 2 (dois) a 5 (cinco) anos, multa e proibição da guarda.\n(...)\n§ 3º As condutas necessárias ao manejo e ao controle da fauna exótica invasora nociva não configuram o crime previsto no caput deste artigo, nos termos do art. 37 desta Lei, vedados os maus-tratos.\n§ 4º (VETADO).” (NR)\nArt. 2º Revogam-se o inciso III do § 1º e o § 2º do art. 29 e o art. 31 da Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais).\nArt. 3º Esta Lei entra em vigor na data de sua publicação.",
+   "tags": [
+    "Lei 15.587/2026",
+    "crimes ambientais",
+    "fauna silvestre"
+   ],
+   "ementaPendente": false,
+   "imagem": "img/lei-15587-2026-trafico-animais-silvestres.jpg",
+   "imagemAlt": "Gaiola de madeira vazia e aberta sobre fundo creme com detalhes em vinho"
+  },
   {
    "id": "stj-qualificadora-surpresa-incompativel-homicidio-transito-dolo-eventual",
    "data": "2026-11-26",
