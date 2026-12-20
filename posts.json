@@ -1,6 +1,58 @@
 {
- "atualizadoEm": "2026-12-18T20:49:39-03:00",
+ "atualizadoEm": "2026-12-20T07:44:06-03:00",
  "posts": [
+  {
+   "id": "stj-inf914-homologacao-sentenca-estrangeira-anistia-prescricao",
+   "data": "2026-12-20",
+   "tribunal": "STJ",
+   "orgao": "Corte Especial",
+   "area": "Execução Penal",
+   "impacto": "desfavoravel",
+   "temas": [
+    "Execução penal"
+   ],
+   "titulo": "STJ: Lei da Anistia e prescrição não impedem homologação de sentença estrangeira em graves violações de direitos humanos",
+   "assunto": "Homologação de sentença estrangeira. Justiça da Itália. Transferência de execução da pena. Brasileiro nato. Aplicação da Lei de Migração. Possibilidade. Operação (Plano) Condor. Década de 1970. Graves violações aos direitos Humanos. Controle de convencionalidade. Sentença da Corte Interamericana de Direitos Humanos. Eficácia vinculante. Coisa julgada internacional. Anistia e prescrição. Normas inadmissíveis para impedir apuração e punição. Condenação a pena de prisão perpétua. Comutação para 30 anos de reclusão. Sentença estrangeira homologada.",
+   "processo": "HDE 8.001-EX, Rel. Ministro Sebastião Reis Júnior, Corte Especial, por maioria, julgado em 21/10/2026, DJEN 27/10/2026.",
+   "fonteNome": "Informativo de Jurisprudência do STJ n. 914",
+   "fonteUrl": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D023181",
+   "rotuloTexto": "Destaque oficial",
+   "texto": "Em situações de graves violações dos direitos humanos, nos termos da jurisprudência da Corte Interamericana de Direitos Humanos, a Lei da Anistia (Lei n. 6.683/1979) e o instituto da prescrição não são obstáculos para a homologação de sentença estrangeira.",
+   "tags": [
+    "homologação de sentença estrangeira",
+    "transferência de execução da pena",
+    "Lei da Anistia",
+    "prescrição"
+   ],
+   "imagem": "img/stj-inf914-homologacao-sentenca-estrangeira-anistia-prescricao.jpg",
+   "imagemAlt": "Documentos oficiais com selos de cera vinho sobre mesa de madeira"
+  },
+  {
+   "id": "stj-inf914-pronuncia-testemunho-ouvir-dizer-confissao-direta",
+   "data": "2026-12-20",
+   "tribunal": "STJ",
+   "orgao": "Sexta Turma",
+   "area": "Processo Penal",
+   "impacto": "desfavoravel",
+   "temas": [
+    "Júri",
+    "Provas e buscas"
+   ],
+   "titulo": "STJ: testemunha que ouviu dos próprios acusados a autoria não configura testemunho de “ouvir dizer” na pronúncia",
+   "assunto": "Homicídio. Pronúncia. Depoimento de testemunha que presenciou declaração dos acusados. Testemunho de \"ouvir dizer\". Não configuração.",
+   "processo": "REsp 2.256.187-SP, Rel. Ministro Sebastião Reis Júnior, Sexta Turma, por unanimidade, julgado em 29/10/2026, DJEN 5/11/2026.",
+   "fonteNome": "Informativo de Jurisprudência do STJ n. 914",
+   "fonteUrl": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D023203",
+   "rotuloTexto": "Destaque oficial",
+   "texto": "Não se equipara ao testemunho de \"ouvir dizer\" o depoimento prestado em juízo por testemunha que afirma ter ouvido diretamente dos próprios acusados a declaração de que seriam responsáveis pelas agressões.",
+   "tags": [
+    "pronúncia",
+    "testemunho indireto",
+    "tribunal do júri"
+   ],
+   "imagem": "img/stj-inf914-pronuncia-testemunho-ouvir-dizer-confissao-direta.jpg",
+   "imagemAlt": "Plenário de tribunal do júri vazio com cadeiras em tom vinho"
+  },
   {
    "id": "stj-agrg-hc-1071694-reformatio-in-pejus-regime-apelacao-defesa",
    "data": "2026-12-18",
