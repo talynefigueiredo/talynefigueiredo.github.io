@@ -1,6 +1,32 @@
 {
- "atualizadoEm": "2026-12-20T07:44:06-03:00",
+ "atualizadoEm": "2026-12-21T14:43:54-03:00",
  "posts": [
+  {
+   "id": "stj-inf913-impenhorabilidade-40-salarios-medida-assecuratoria-penal",
+   "data": "2026-12-21",
+   "tribunal": "STJ",
+   "orgao": "Quinta Turma",
+   "area": "Processo Penal",
+   "impacto": "desfavoravel",
+   "temas": [
+    "Prisões e cautelares"
+   ],
+   "titulo": "STJ: impenhorabilidade de até 40 salários mínimos não se aplica automaticamente a valores com indícios concretos de origem ilícita",
+   "assunto": "Medida assecuratória penal. Bloqueio de ativos financeiros. Impenhorabilidade de quantia até quarenta salários-mínimos. Art. 833, X, do CPC. Aplicação analógica ao processo penal. Impossibilidade no caso de indícios concretos de origem ilícita dos valores. Ônus probatório escalonado. Demonstração prévia, pela acusação, de indícios suficientes da proveniência ilícita. Ônus defensivo subsequente de contraprova. Ausência de prova mínima de proveniência lícita e de comprometimento da subsistência.",
+   "processo": "REsp 2.251.935-DF, Rel. Ministro Ribeiro Dantas, Quinta Turma, por unanimidade, julgado em 6/10/2026, DJEN 14/10/2026.",
+   "fonteNome": "Informativo de Jurisprudência do STJ n. 913",
+   "fonteUrl": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D023001",
+   "rotuloTexto": "Destaque oficial",
+   "texto": "I. A impenhorabilidade de até 40 salários-mínimos prevista no art. 833, X, do CPC não incide automaticamente, por analogia, sobre valores submetidos a medida assecuratória penal quando existem indícios concretos de que constituem produto ou proveito de crime.\nII. A proteção do art. 833, X, do CPC pressupõe patrimônio legitimamente constituído e não estabelece reserva intangível em favor de valores cuja origem ilícita integra o objeto da persecução penal.",
+   "tags": [
+    "medida assecuratória penal",
+    "bloqueio de ativos",
+    "impenhorabilidade",
+    "art. 833 CPC"
+   ],
+   "imagem": "img/stj-inf913-impenhorabilidade-40-salarios-medida-assecuratoria-penal.jpg",
+   "imagemAlt": "Cofre antigo de metal, moedas e livro de capa vinho sobre mesa de madeira"
+  },
   {
    "id": "stj-inf914-homologacao-sentenca-estrangeira-anistia-prescricao",
    "data": "2026-12-20",
