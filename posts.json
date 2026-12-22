@@ -1,6 +1,33 @@
 {
- "atualizadoEm": "2026-12-21T14:43:54-03:00",
+ "atualizadoEm": "2026-12-22T14:55:00-03:00",
  "posts": [
+  {
+   "id": "stf-agr-hc-278724-monitoramento-eletronico-excesso-prazo",
+   "data": "2026-12-22",
+   "tribunal": "STF",
+   "orgao": "Primeira Turma",
+   "area": "Processo Penal",
+   "impacto": "favoravel",
+   "temas": [
+    "Prisões e cautelares",
+    "Recursos e HC"
+   ],
+   "titulo": "STF: transcurso de quase dois anos sem denúncia torna desproporcional manter o monitoramento eletrônico de investigado",
+   "assunto": "AGRAVO REGIMENTAL NO HABEAS CORPUS. DIREITO PROCESSUAL PENAL. RECURSO INTERPOSTO PELO MINISTÉRIO PÚBLICO FEDERAL. OPERAÇÃO SISAMNES. PACIENTE INVESTIGADO NO ÂMBITO DO SUPERIOR TRIBUNAL DE JUSTIÇA PELA SUPOSTA PRÁTICA DOS CRIMES DE CORRUPÇÃO PASSIVA E ORGANIZAÇÃO CRIMINOSA. CONCESSÃO DA ORDEM PARA REVOGAR A MEDIDA CAUTELAR DE MONITORAMENTO ELETRÔNICO. AUSÊNCIA DE FUNDAMENTAÇÃO CONCRETA E CONTEMPORÂNEA A JUSTIFICAR A NECESSIDADE E A PROPORCIONALIDADE DA MANUTENÇÃO DA MEDIDA. EXCESSO DE PRAZO CONFIGURADO. AGRAVO REGIMENTAL A QUE SE NEGA PROVIMENTO.",
+   "processo": "AgR no HC 278.724, Rel. Ministro Cristiano Zanin, Primeira Turma, julgado em 9/12/2026.",
+   "fonteNome": "Consulta processual do STF – pesquise pelo número do processo",
+   "fonteUrl": "https://portal.stf.jus.br/",
+   "rotuloTexto": "Ementa",
+   "texto": "I. Caso em exame\n1. O paciente é investigado no âmbito do Inquérito Policial n. 1.852/DF, em trâmite no Superior Tribunal de Justiça, no qual se apura a suposta prática dos crimes de corrupção passiva (art. 317 do Código Penal — CP), corrupção ativa (art. 333 do CP) lavagem de dinheiro (art. 1º da Lei n. 9.613/1998) e organização criminosa (art. 2º da Lei n. 12.850/2013), relacionados à denominada “Operação Sisamnes”.\n2. A decisão agravada concedeu a ordem de habeas corpus para determinar a retirada da tornozeleira eletrônica imposta ao paciente.\n3. Busca-se o provimento do agravo regimental, “de modo que seja reformada a decisão que concedeu a ordem de habeas corpus, com a manutenção da medida cautelar de monitoramento eletrônico do agravado”.\nII. Questão em discussão\n4. Verificar se os argumentos veiculados pelo agravante no agravo regimental são aptos a justificar a reforma da decisão agravada.\nIII. Razões de decidir\n5. A despeito da gravidade dos fatos investigados no âmbito do Inquérito Policial n. 1.852/DF, em trâmite no Superior Tribunal de Justiça, os fundamentos expostos para a manutenção da medida cautelar de monitoramento eletrônico, no atual estágio das investigações, não se mostram suficientes para justificar.\n6. Considerando o transcurso de quase 2 anos desde a imposição das medidas cautelares alternativas, sem que tenha sido oferecida denúncia, o pleito de revogação da medida sob exame deve ser acolhido. Com efeito, mostra-se possível, neste momento, compatibilizar o regular andamento das investigações, resguardado pela manutenção das demais medidas cautelares impostas, com a retomada, ainda que parcial, das atividades privadas do investigado não diretamente relacionadas ao objeto da apuração.\n7. O significativo transcurso do tempo, sem demonstração concreta e atual da imprescindibilidade dessa específica restrição, torna desproporcional a sua manutenção, sobretudo porque o regular andamento das investigações pode ser suficientemente resguardado pelas demais medidas cautelares ainda vigentes.\n8. A conclusão ora alcançada está estritamente vinculada às circunstâncias específicas do paciente e não autoriza sua extensão automática aos demais investigados no âmbito da mesma operação. Eventuais pedidos de revogação ou flexibilização das medidas cautelares deverão ser apreciados individualmente, à luz da situação concreta de cada investigado, do estágio atual das investigações e dos elementos probatórios até então produzidos, especialmente daqueles relacionados à natureza e à intensidade de sua suposta participação nos fatos apurados.\n9. Ordem de habeas corpus concedida para revogar a medida cautelar de monitoramento eletrônico, mantidas, por ora, as demais medidas cautelares impostas ao paciente.\nIV. Dispositivo\n10. Agravo regimental do Ministério Público Federal a que se nega provimento.",
+   "tags": [
+    "monitoramento eletrônico",
+    "medidas cautelares",
+    "excesso de prazo",
+    "habeas corpus"
+   ],
+   "imagem": "img/stf-agr-hc-278724-monitoramento-eletronico-excesso-prazo.jpg",
+   "imagemAlt": "Tornozeleira eletrônica aberta sobre mesa de madeira, ao lado de documentos encadernados e uma caneta-tinteiro"
+  },
   {
    "id": "stj-inf913-impenhorabilidade-40-salarios-medida-assecuratoria-penal",
    "data": "2026-12-21",
