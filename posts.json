@@ -1,6 +1,33 @@
 {
- "atualizadoEm": "2026-12-29T14:44:00-03:00",
+ "atualizadoEm": "2026-12-29T20:50:00-03:00",
  "posts": [
+  {
+   "id": "stj-aresp-3209805-silencio-seletivo-reu-juri",
+   "data": "2026-12-29",
+   "tribunal": "STJ",
+   "orgao": "Quinta Turma",
+   "area": "Processo Penal",
+   "impacto": "favoravel",
+   "temas": [
+    "Júri",
+    "Nulidades"
+   ],
+   "titulo": "STJ: réu pode exercer o silêncio seletivo no júri, respondendo só ao juiz, à defesa e aos jurados, sem cerceamento da acusação",
+   "assunto": "DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. ABSOLVIÇÃO DE QUATRO RÉUS PELO CONSELHO DE SENTENÇA. RECURSO DO MINISTÉRIO PÚBLICO. ARGUIDA NULIDADE PELA RECUSA DE ENTREGA DE COMPÊNDIO DE CÓPIAS DOS AUTOS AOS JURADOS E DE EXIBIÇÃO DE VÍDEO DURANTE INQUIRIÇÃO. PREJUÍZO NÃO DEMONSTRADO. ACÓRDÃO ALINHADO À JURISPRUDÊNCIA DO STJ NOS TERMOS DA SÚMULA N. 83/STJ. REVISÃO QUE EXIGE REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. SUPOSTA PARCIALIDADE DO JUIZ-PRESIDENTE NA OITIVA DE TESTEMUNHA. FUNDAMENTO DA PRECLUSÃO NÃO IMPUGNADO. ÓBICE DA SÚMULA N. 283/STF. SILÊNCIO SELETIVO DOS ACUSADOS QUANTO ÀS PERGUNTAS DA ACUSAÇÃO. LEGITIMIDADE. GARANTIA DA NÃO AUTOINCRIMINAÇÃO. DESPROVIMENTO.",
+   "processo": "AREsp n. 3.209.805/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.",
+   "fonteNome": "Consulta processual do STJ – pesquise pelo número do processo",
+   "fonteUrl": "https://consulta-processo.web.stj.jus.br/",
+   "rotuloTexto": "Ementa",
+   "texto": "I. Caso em exame\n1. Agravo em recurso especial interposto pelo Ministério Público contra decisão que inadmitiu o recurso especial pelas Súmulas n. 7 e 83/STJ. O recurso especial impugna acórdão do Tribunal Regional Federal da 4ª Região que manteve a absolvição de quatro réus denunciados por homicídio qualificado ocorrido em 2008, em Porto Alegre/RS. O Conselho de Sentença reconheceu a materialidade e negou que os réus tivessem concorrido para a morte da vítima.\n2. O recorrente aponta nulidades da sessão plenária. Alega a recusa de entrega aos jurados de compêndio de cópias dos autos e de exibição de vídeo durante a inquirição de testemunha. Sustenta que o deferimento aos réus do direito de não responder às perguntas da acusação cerceou o Ministério Público. Afirma, ainda, que o juiz-presidente tolerou ofensas da defesa a testemunha de acusação.\nII. Questão em discussão\n3. Há quatro questões em discussão: (i) saber se o agravo impugnou os fundamentos da decisão de inadmissão; (ii) saber se a recusa de entrega do compêndio e de exibição do vídeo gerou nulidade; (iii) saber se houve quebra da imparcialidade do juiz-presidente na oitiva de testemunha; e (iv) saber se o silêncio seletivo dos réus quanto às perguntas da acusação cerceou o Ministério Público.\nIII. Razões de decidir\n4. O agravo impugnou de forma específica os dois fundamentos da decisão de inadmissão. Demonstrou que as nulidades decorrem de atos registrados na ata e no acórdão. Apontou também a falta de aderência dos precedentes invocados. Afasta-se a Súmula n. 182/STJ.\n5. A alegada ofensa ao art. 5º, LIV e LV, da Constituição Federal não se examina em recurso especial, sob pena de usurpação da competência do Supremo Tribunal Federal.\n6. A nulidade, relativa ou absoluta, exige demonstração de prejuízo, também no procedimento do júri. O acórdão afastou o prejuízo com base em premissas concretas. As defesas também ficaram impedidas de entregar material aos jurados. Os jurados podiam acessar os autos nos debates. O Ministério Público não especificou o conteúdo do compêndio e dispensou a réplica. O vídeo tinha 35 minutos, e a testemunha já confirmara os depoimentos nele gravados. Rever essa conclusão exigiria reexame de provas.\n7. O acórdão declarou preclusa a alegação de parcialidade do juiz-presidente porque nada se registrou na ata da sessão. O recurso especial não impugnou esse fundamento autônomo. A revisão da imparcialidade e da ausência de prejuízo exigiria, ademais, reexame de provas.\n8. O direito ao silêncio pode ser exercido de forma seletiva. O réu pode responder apenas às perguntas do juiz, da defesa e dos jurados. A orientação da Quinta Turma converge com a do Supremo Tribunal Federal. O silêncio não pode ser interpretado em prejuízo da defesa nem explorado nos debates. Dispensar perguntas que os réus já declararam que não responderiam não cerceia a acusação.\nIV. Dispositivo\n9. Agravo conhecido para conhecer parcialmente do recurso especial e, nessa extensão, negar-lhe provimento.",
+   "tags": [
+    "direito ao silêncio",
+    "silêncio seletivo",
+    "tribunal do júri",
+    "não autoincriminação"
+   ],
+   "imagem": "img/stj-aresp-3209805-silencio-seletivo-reu-juri.jpg",
+   "imagemAlt": "Bancada de madeira com microfone, pasta e jarra de água diante de plenário vazio, em tons creme e vinho"
+  },
   {
    "id": "stj-agrg-hc-1086496-busca-sede-empresa-fundadas-razoes",
    "data": "2026-12-29",
