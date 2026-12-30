@@ -1,6 +1,34 @@
 {
- "atualizadoEm": "2026-12-29T20:50:00-03:00",
+ "atualizadoEm": "2026-12-30T14:50:00-03:00",
  "posts": [
+  {
+   "id": "lei-15605-2026-sustentacao-oral-habeas-corpus",
+   "data": "2026-12-30",
+   "tribunal": "Legislação",
+   "orgao": "Presidência da República",
+   "area": "Processo Penal",
+   "impacto": "favoravel",
+   "temas": [
+    "Alterações legislativas",
+    "Recursos e HC"
+   ],
+   "titulo": "Lei 15.605/2026 assegura sustentação oral no julgamento de habeas corpus e no agravo interno contra decisão monocrática que o extingue",
+   "assunto": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento.",
+   "processo": "Lei nº 15.605, de 28 de dezembro de 2026. Vigência na data da publicação (art. 4º).",
+   "fonteNome": "Lei nº 15.605/2026 – Planalto",
+   "fonteUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15605.htm",
+   "rotuloTexto": "Texto da lei",
+   "texto": "Art. 1º Esta Lei altera o art. 664 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que tenha extinguido habeas corpus ou lhe negado seguimento.\nArt. 2º O art. 664 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), passa a vigorar com as seguintes alterações:\n“Art. 664. (...)\nParágrafo único. (Revogado).\n§ 1º Se o impetrante o requerer na impetração, será intimado da data do julgamento do habeas corpus, no qual ser-lhe-á assegurada a sustentação oral.\n§ 2º Caberá sustentação oral no agravo interno interposto contra decisão monocrática que extinguir o habeas corpus ou lhe negar seguimento, ainda que tenha sido analisada a hipótese do § 2º do art. 654 deste Código.\n§ 3º Aplicar-se-á ao julgamento do habeas corpus e do agravo interno interposto contra decisão monocrática que o extinguir ou lhe negar seguimento o previsto no art. 937 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).” (NR)\nArt. 3º Revoga-se o parágrafo único do art. 664 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).\nArt. 4º Esta Lei entra em vigor na data de sua publicação.",
+   "tags": [
+    "Lei 15.605/2026",
+    "sustentação oral",
+    "habeas corpus",
+    "art. 664 do CPP"
+   ],
+   "ementaPendente": false,
+   "imagem": "img/lei-15605-2026-sustentacao-oral-habeas-corpus.jpg",
+   "imagemAlt": "Púlpito de madeira clara com microfone e papéis em sala de tribunal em tons de vinho e creme"
+  },
   {
    "id": "stj-aresp-3209805-silencio-seletivo-reu-juri",
    "data": "2026-12-29",
